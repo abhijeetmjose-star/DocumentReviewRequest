@@ -206,73 +206,154 @@ export default function Home() {
       </section>
 
       {/* SERVICES PREVIEW */}
-      <section className="bg-[#071D35] py-24 md:py-32">
-        <div className="max-w-[1280px] mx-auto px-8 md:px-12 lg:px-20">
-          <RevealSection className="mb-16">
-            <p className="text-[#C99A3D] text-[10px] tracking-[0.35em] font-medium mb-4">
-              WHAT WE DO
-            </p>
-            <h2
-              className="text-4xl md:text-[48px] font-light text-white leading-[1.1] tracking-[-0.01em] max-w-xl"
-              style={{ fontFamily: 'var(--font-serif)' }}
-            >
-              Comprehensive land &amp; real-estate solutions
-            </h2>
-          </RevealSection>
+  <section className="bg-[#071D35] py-24 md:py-32">
+    <div className="max-w-[1280px] mx-auto px-8 md:px-12 lg:px-20">
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px bg-white/10">
-            {serviceCards.map((s, i) => (
-              <RevealSection key={s.num} delay={`reveal-delay-${(i % 3) + 1}`}>
-                <Link
-                  to="/services"
-                  className="group block bg-[#071D35] p-8 md:p-10 border border-white/0 hover:border-[#C99A3D]/40 transition-all duration-300 hover:-translate-y-1"
-                >
-                  <div className="flex items-start justify-between mb-6">
-                    <span
-                      className="text-white/15 text-4xl font-light leading-none"
-                      style={{ fontFamily: 'var(--font-serif)' }}
-                    >
-                      {s.num}
-                    </span>
-                    <div className="text-[#C99A3D] opacity-70 group-hover:opacity-100 transition-opacity">{s.icon}</div>
-                  </div>
-                  <h3
-                    className="text-white text-[11px] tracking-[0.2em] font-medium mb-3"
-                  >
-                    {s.title}
-                  </h3>
-                  <p className="text-white/40 text-sm leading-relaxed mb-6 group-hover:text-white/60 transition-colors">
-                    {s.desc}
-                  </p>
-                  <div className="flex items-center gap-2 text-[#C99A3D] text-[10px] tracking-[0.2em]">
-                    <span>LEARN MORE</span>
-                    <svg
-                      className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-1"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                    </svg>
-                  </div>
-                </Link>
-              </RevealSection>
-            ))}
-          </div>
+      {/* Section Header */}
+      <RevealSection className="mb-16">
+        <p className="text-[#C99A3D] text-[10px] tracking-[0.35em] font-medium mb-4">
+          WHAT WE DO
+        </p>
 
-          <RevealSection className="mt-12 text-center">
+        <h2
+          className="text-4xl md:text-[48px] font-light text-white leading-[1.1] tracking-[-0.01em] max-w-xl"
+          style={{ fontFamily: 'var(--font-serif)' }}
+        >
+          Comprehensive land &amp; real-estate solutions
+        </h2>
+      </RevealSection>
+
+
+      {/* Services Grid */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px bg-white/10">
+
+        {serviceCards.map((s, i) => (
+          <RevealSection
+            key={s.num}
+            delay={`reveal-delay-${(i % 3) + 1}`}
+            className="h-full"
+          >
             <Link
               to="/services"
-              className="inline-flex items-center gap-2 border border-[#C99A3D]/50 text-[#C99A3D] text-[11px] tracking-[0.2em] font-medium px-8 py-4 transition-all duration-200 hover:bg-[#C99A3D] hover:text-[#041426] hover:-translate-y-0.5"
+              className="
+                group
+                flex
+                h-full
+                flex-col
+                bg-[#071D35]
+                p-8
+                md:p-10
+                border
+                border-white/0
+                hover:border-[#C99A3D]/40
+                hover:shadow-[0_8px_30px_rgba(0,0,0,0.18)]
+                transition-all
+                duration-300
+              "
             >
-              VIEW ALL SERVICES
-              <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-              </svg>
+
+              {/* Number + Icon */}
+              <div className="flex items-start justify-between mb-6">
+
+                <span
+                  className="text-white/15 text-4xl font-light leading-none"
+                  style={{ fontFamily: 'var(--font-serif)' }}
+                >
+                  {s.num}
+                </span>
+
+                <div className="text-[#C99A3D] opacity-70 group-hover:opacity-100 transition-opacity">
+                  {s.icon}
+                </div>
+
+              </div>
+
+
+              {/* Title */}
+              <h3 className="text-white text-[11px] tracking-[0.2em] font-medium mb-3">
+                {s.title}
+              </h3>
+
+
+              {/* Description */}
+              <p className="text-white/40 text-sm leading-relaxed mb-6 group-hover:text-white/60 transition-colors">
+                {s.desc}
+              </p>
+
+
+              {/* Learn More */}
+              <div className="mt-auto flex items-center gap-2 text-[#C99A3D] text-[10px] tracking-[0.2em]">
+
+                <span>
+                  LEARN MORE
+                </span>
+
+                <svg
+                  className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-1"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M17 8l4 4m0 0l-4 4m4-4H3"
+                  />
+                </svg>
+
+              </div>
+
             </Link>
           </RevealSection>
-        </div>
-      </section>
+        ))}
+
+      </div>
+
+
+      {/* View All Services */}
+      <RevealSection className="mt-12 text-center">
+        <Link
+          to="/services"
+          className="
+            inline-flex
+            items-center
+            gap-2
+            border
+            border-[#C99A3D]/50
+            text-[#C99A3D]
+            text-[11px]
+            tracking-[0.2em]
+            font-medium
+            px-8
+            py-4
+            transition-all
+            duration-200
+            hover:bg-[#C99A3D]
+            hover:text-[#041426]
+            hover:-translate-y-0.5
+          "
+        >
+          VIEW ALL SERVICES
+
+          <svg
+            className="w-4 h-4"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              strokeWidth={2}
+              d="M17 8l4 4m0 0l-4 4m4-4H3"
+            />
+          </svg>
+        </Link>
+      </RevealSection>
+
+    </div>
+  </section>
 
       {/* WHY NIVARA */}
       <section className="bg-[#FCFBF8] py-0 overflow-hidden">
