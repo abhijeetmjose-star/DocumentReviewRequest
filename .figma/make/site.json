@@ -1,0 +1,10 @@
+{
+  "description": "Extracts and summarizes key information from documents to quickly deliver user-specific insights, saving time and enhancing productivity.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
