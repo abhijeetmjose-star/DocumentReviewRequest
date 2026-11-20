@@ -4,7 +4,7 @@ const quickLinks = [
   { to: '/', label: 'Home' },
   { to: '/about', label: 'About Us' },
   { to: '/services', label: 'Services' },
-  { to: '/contact', label: 'Contact' },
+  { to: '/contact', label: 'Partner With Us' },
 ];
 
 const services = [

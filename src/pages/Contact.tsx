@@ -133,7 +133,7 @@ export default function Contact() {
   return (
     <>
       {/* HERO */}
-      <section className="relative min-h-[55vh] flex items-end pb-20 md:pb-24 bg-[#041426] overflow-hidden">
+      <section className="relative mt-[72px] min-h-[calc(100dvh-72px)] flex items-center py-12 md:py-16 bg-[#041426] overflow-hidden">
         <div className="absolute inset-0">
           <img
             src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1920&h=800&fit=crop&auto=format"
@@ -145,7 +145,7 @@ export default function Contact() {
         </div>
         <div className="relative max-w-[1280px] mx-auto px-8 md:px-12 lg:px-20 w-full">
           <p className="text-[#C99A3D] text-[10px] tracking-[0.35em] font-medium mb-4 gold-line">
-            CONTACT US
+            PARTNER WITH US
           </p>
           <h1
             className="text-4xl md:text-5xl lg:text-[58px] font-light text-white leading-[1.08] tracking-[-0.01em] mb-5 max-w-2xl"
@@ -169,7 +169,7 @@ export default function Contact() {
                 className="text-2xl md:text-3xl font-light text-[#071D35] leading-[1.2] mb-8"
                 style={{ fontFamily: 'var(--font-serif)' }}
               >
-                Contact Nivara
+                Partner With Us
               </h2>
 
               <div className="space-y-7">

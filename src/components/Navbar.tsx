@@ -5,7 +5,6 @@ const links = [
   { to: '/', label: 'HOME' },
   { to: '/about', label: 'ABOUT US' },
   { to: '/services', label: 'SERVICES' },
-  { to: '/contact', label: 'CONTACT' },
 ];
 
 export default function Navbar() {
@@ -37,7 +36,7 @@ export default function Navbar() {
   return (
     <>
       <header
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 lg:left-1/2 lg:right-auto lg:-translate-x-1/2 lg:w-[1440px] ${
+        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
           scrolled ? 'bg-[#041426]/98 shadow-[0_1px_0_0_rgba(201,154,61,0.2)]' : 'bg-[#071D35]'
         }`}
       >

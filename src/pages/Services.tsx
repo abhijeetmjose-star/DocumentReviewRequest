@@ -17,7 +17,7 @@ const services = [
     slug: 'land-aggregation',
     desc: 'Identifying and aggregating suitable land parcels for strategic development and growth.',
     detail: 'We work with landowners and developers to identify and consolidate land parcels that hold strategic commercial value. Our approach is methodical — we evaluate location, connectivity, regulatory conditions and commercial viability before recommending any aggregation opportunity.',
-    image: 'https://images.unsplash.com/photo-1548247416-ec66f4900b2e?w=800&h=600&fit=crop&auto=format',
+    image: '/service-land-dealing.png',
     imageAlt: 'Aerial view of land parcels',
     icon: (
       <svg className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -73,7 +73,7 @@ const services = [
     slug: 'ev-charging',
     desc: 'Supporting opportunities for EV charging infrastructure and sustainable mobility.',
     detail: 'As India transitions to electric mobility, strategically located land holds significant value for EV charging infrastructure. We identify and facilitate land partnerships for EV charging operators and energy companies.',
-    image: 'https://images.unsplash.com/photo-1593941707882-a5bba53b0998?w=800&h=600&fit=crop&auto=format',
+    image: '/service-ev-charging.png',
     imageAlt: 'EV charging infrastructure',
     icon: (
       <svg className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -101,10 +101,10 @@ export default function Services() {
   return (
     <>
       {/* HERO */}
-      <section className="relative min-h-[65vh] flex items-end pb-20 md:pb-28 bg-[#041426] overflow-hidden">
+      <section className="relative mt-[72px] min-h-[calc(100dvh-72px)] flex items-center py-12 md:py-16 bg-[#041426] overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src="https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=1920&h=900&fit=crop&auto=format"
+            src="/services-hero-planning.png"
             alt="Modern architecture and infrastructure"
             className="w-full h-full object-cover opacity-35"
           />
@@ -265,7 +265,7 @@ export default function Services() {
             to="/contact"
             className="inline-flex items-center gap-2 bg-[#C99A3D] text-[#041426] text-[11px] tracking-[0.2em] font-semibold px-10 py-4 transition-all duration-200 hover:bg-[#E0B65C] hover:-translate-y-0.5"
           >
-            CONTACT NIVARA
+            PARTNER WITH US
             <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
             </svg>

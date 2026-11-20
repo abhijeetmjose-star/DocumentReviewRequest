@@ -91,10 +91,10 @@ export default function About() {
   return (
     <>
       {/* HERO */}
-      <section className="relative min-h-[65vh] flex items-end pb-20 md:pb-28 bg-[#041426] overflow-hidden">
+      <section className="relative mt-[72px] min-h-[calc(100dvh-72px)] flex items-center py-12 md:py-16 bg-[#041426] overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1920&h=900&fit=crop&auto=format"
+            src="/about-hero-cityscape.png"
             alt="Aerial view of urban development"
             className="w-full h-full object-cover opacity-40"
           />
@@ -234,54 +234,6 @@ export default function About() {
         </div>
       </section>
 
-      {/* DIRECTORS */}
-      <section className="bg-[#FCFBF8] py-24 md:py-32 border-t border-[#071D35]/8">
-        <div className="max-w-[1280px] mx-auto px-8 md:px-12 lg:px-20">
-          <RevealSection className="mb-14 text-center">
-            <p className="text-[#C99A3D] text-[10px] tracking-[0.35em] font-medium mb-4">
-              LEADERSHIP
-            </p>
-            <h2
-              className="text-4xl md:text-[46px] font-light text-[#071D35] leading-[1.1]"
-              style={{ fontFamily: 'var(--font-serif)' }}
-            >
-              The people behind Nivara
-            </h2>
-          </RevealSection>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 max-w-2xl mx-auto">
-            {[
-              { name: 'ASHRITH KASHYAP', role: 'Director', initials: 'AK' },
-              { name: 'KAPIL RAJU', role: 'Director', initials: 'KR' },
-            ].map((d, i) => (
-              <RevealSection key={d.name} delay={`reveal-delay-${i + 1}`}>
-                <div className="group">
-                  <div className="relative h-72 bg-[#071D35] overflow-hidden mb-6">
-                    <div className="absolute inset-0 flex items-center justify-center">
-                      <div className="text-center">
-                        <span
-                          className="text-5xl font-light text-white/20"
-                          style={{ fontFamily: 'var(--font-serif)' }}
-                        >
-                          {d.initials}
-                        </span>
-                      </div>
-                    </div>
-                    <div className="absolute bottom-0 left-0 right-0 h-1 bg-[#C99A3D] scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left" />
-                  </div>
-                  <h3
-                    className="text-[#071D35] text-[13px] tracking-[0.2em] font-semibold mb-1"
-                  >
-                    {d.name}
-                  </h3>
-                  <p className="text-[#C99A3D] text-[11px] tracking-[0.15em]">{d.role}</p>
-                </div>
-              </RevealSection>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* VALUES */}
       <section className="bg-[#071D35] py-24 md:py-32">
         <div className="max-w-[1280px] mx-auto px-8 md:px-12 lg:px-20">
@@ -329,7 +281,7 @@ export default function About() {
             to="/contact"
             className="inline-flex items-center gap-2 bg-[#071D35] text-white text-[11px] tracking-[0.2em] font-medium px-10 py-4 transition-all duration-200 hover:bg-[#C99A3D] hover:text-[#041426] hover:-translate-y-0.5"
           >
-            CONTACT NIVARA
+            PARTNER WITH US
             <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
             </svg>

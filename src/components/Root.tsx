@@ -11,7 +11,7 @@ export default function Root() {
   }, [pathname]);
 
   return (
-    <div className="min-h-screen flex flex-col w-full lg:w-[1440px] lg:mx-auto">
+    <div className="min-h-screen flex flex-col w-full">
       <Navbar />
       <main className="flex-1 w-full">
         <Outlet />
